@@ -442,6 +442,21 @@
         <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Willy"/>
     </Declaration>
     <Declaration>
+        <NamedIndividual IRI="http://www.wikidata.org/entity/Q104123"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.wikidata.org/entity/Q36479"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.wikidata.org/entity/Q44578"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.wikidata.org/entity/Q473628"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.wikidata.org/entity/Q595"/>
+    </Declaration>
+    <Declaration>
         <Datatype abbreviatedIRI="xsd:date"/>
     </Declaration>
     <Declaration>
@@ -1372,6 +1387,26 @@
         <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
         <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Willy"/>
     </ClassAssertion>
+    <SameIndividual>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.wikidata.org/entity/Q595"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <NamedIndividual IRI="http://www.wikidata.org/entity/Q36479"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.wikidata.org/entity/Q104123"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <NamedIndividual IRI="http://www.wikidata.org/entity/Q473628"/>
+    </SameIndividual>
+    <SameIndividual>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.wikidata.org/entity/Q44578"/>
+    </SameIndividual>
     <ObjectPropertyAssertion>
         <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#seDerouleDans"/>
         <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Berlinale"/>
@@ -1983,6 +2018,11 @@
         <Literal datatypeIRI="&xsd;positiveInteger">112</Literal>
     </DataPropertyAssertion>
     <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <Literal datatypeIRI="&xsd;string">Q595</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
         <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
         <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
         <Literal datatypeIRI="&xsd;string">Intouchables</Literal>
@@ -2071,6 +2111,11 @@
         <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
         <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
         <Literal datatypeIRI="&xsd;positiveInteger">88</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <Literal datatypeIRI="&xsd;string">Q36479</Literal>
     </DataPropertyAssertion>
     <DataPropertyAssertion>
         <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
@@ -2213,6 +2258,11 @@
         <Literal datatypeIRI="&xsd;positiveInteger">154</Literal>
     </DataPropertyAssertion>
     <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <Literal datatypeIRI="&xsd;string">Q104123</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
         <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
         <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
         <Literal datatypeIRI="&xsd;string">Pulp Fiction
@@ -2290,6 +2340,11 @@ Bukater</Literal>
         <Literal datatypeIRI="&xsd;positiveInteger">112</Literal>
     </DataPropertyAssertion>
     <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <Literal datatypeIRI="&xsd;string">Q473628</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
         <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
         <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
         <Literal datatypeIRI="&xsd;string">Sauvez Willy</Literal>
@@ -2323,6 +2378,11 @@ Bukater</Literal>
         <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
         <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
         <Literal datatypeIRI="&xsd;positiveInteger">194</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <Literal datatypeIRI="&xsd;string">Q44578</Literal>
     </DataPropertyAssertion>
     <DataPropertyAssertion>
         <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
@@ -2386,8 +2446,8 @@ Bukater</Literal>
         <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#figureDans"/>
     </InverseObjectProperties>
     <InverseObjectProperties>
-        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
         <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estCategorieDe"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
     </InverseObjectProperties>
     <InverseObjectProperties>
         <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estGenreDe"/>
@@ -2406,8 +2466,8 @@ Bukater</Literal>
         <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#apparaitDans"/>
     </InverseObjectProperties>
     <InverseObjectProperties>
-        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourReview"/>
         <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#concerne"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourReview"/>
     </InverseObjectProperties>
     <InverseObjectProperties>
         <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRecu"/>
