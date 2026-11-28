@@ -1,0 +1,3191 @@
+<?xml version="1.0"?>
+
+
+<!DOCTYPE Ontology [
+    <!ENTITY xsd "http://www.w3.org/2001/XMLSchema#" >
+    <!ENTITY xml "http://www.w3.org/XML/1998/namespace" >
+    <!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#" >
+    <!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#" >
+]>
+
+
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/hp/ontologies/2026/10/CinemaOnto"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     ontologyIRI="http://www.semanticweb.org/hp/ontologies/2026/10/CinemaOnto">
+    <Prefix name="" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Scenariste"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aEcrit"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourActeur"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourAnimal"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourNationalite"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPaysOrigine"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourReview"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRecu"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRedige"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRemporte"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aSiegeDans"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#accueille"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#apparaitDans"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#concerne"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#decerne"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estAttribueAFilm"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estAttribueAPersonne"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estCategorieDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estDecernePar"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEcritPar"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEnLangue"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estGenreDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estInterpretePar"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estLangueDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estNationaliteDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estPaysOrigineDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estPresenteA"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estProduitPar"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estSiegeDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#figureDans"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#interprete"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#joueDans"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#presente"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#produit"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#realise"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#redigeePar"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#seDerouleDans"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeCreation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeFondation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneePrix"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeSortie"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeISO"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeLangue"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#datePublication"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#espece"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomAnimal"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomCategorie"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomFestival"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomGenre"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomLangue"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPays"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPrix"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomStudio"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#note"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#synopsis"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#ville"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Allemagne"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Anglais"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Animation"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Aventure"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Berlinale"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CesarMeilleurActeur2012"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Comedie"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CourtMetrage"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueA"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueB"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueIntouchables"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueTitanic"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Documentaire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Drame"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Driss"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EricToledano"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FestivalDeCannes"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Francais"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#France"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FrancoisCluzet"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Gaumont"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Italie"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JackDawson"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JamesCameron"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JohnTravolta"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#KateWinslet"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Keiko"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeonardoDiCaprio"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LongMetrage"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Miramax"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#MostraDeVenise"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OlivierNakache"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OmarSy"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleurFilm1998"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleurRealisateur1998"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleureChanson1995"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PalmeDOr1994"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Philippe"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Policier"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#QuentinTarantino"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RobMinkoff"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RogerAllers"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Romance"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RoseDeWittBukater"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RoyaumeUni"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Simba"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SimonWincer"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#TwentiethCenturyFox"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#VincentVega"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#WaltDisneyPictures"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#WarnerBros"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Willy"/>
+    </Declaration>
+    <Declaration>
+        <Datatype abbreviatedIRI="xsd:date"/>
+    </Declaration>
+    <Declaration>
+        <Datatype abbreviatedIRI="xsd:gYear"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#joueDans"/>
+                <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#realise"/>
+                <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Scenariste"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aEcrit"/>
+                <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#interprete"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#figureDans"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#espece"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomAnimal"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estCategorieDe"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomCategorie"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#seDerouleDans"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        </ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomFestival"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#ville"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <DataMaxCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeCreation"/>
+            <Datatype abbreviatedIRI="xsd:gYear"/>
+        </DataMaxCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPaysOrigine"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEnLangue"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourActeur"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourAnimal"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourReview"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRecu"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEcritPar"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Scenariste"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estPresenteA"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estProduitPar"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        </ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeSortie"/>
+            <Datatype abbreviatedIRI="xsd:gYear"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
+            <Datatype abbreviatedIRI="xsd:positiveInteger"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <DataMaxCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataMaxCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <DataMaxCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#synopsis"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataMaxCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estGenreDe"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomGenre"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeLangue"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomLangue"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeISO"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPays"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#apparaitDans"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+            <Datatype abbreviatedIRI="xsd:boolean"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourNationalite"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRemporte"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        <DataMaxCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+            <Datatype abbreviatedIRI="xsd:date"/>
+        </DataMaxCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        <DataMaxCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataMaxCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        <DataMaxCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataMaxCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        <ObjectMaxCardinality cardinality="1">
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estDecernePar"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        </ObjectMaxCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneePrix"/>
+            <Datatype abbreviatedIRI="xsd:gYear"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPrix"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#concerne"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        </ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#redigeePar"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        </ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#note"/>
+            <Datatype abbreviatedIRI="xsd:decimal"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+        <DataMaxCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#datePublication"/>
+            <Datatype abbreviatedIRI="xsd:date"/>
+        </DataMaxCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Scenariste"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aSiegeDans"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        </ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+        <DataExactCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomStudio"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+        <DataMaxCardinality cardinality="1">
+            <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeFondation"/>
+            <Datatype abbreviatedIRI="xsd:gYear"/>
+        </DataMaxCardinality>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Allemagne"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Anglais"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Animation"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Aventure"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Berlinale"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CesarMeilleurActeur2012"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Comedie"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CourtMetrage"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueA"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueB"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueIntouchables"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueTitanic"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Documentaire"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Drame"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Driss"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EricToledano"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Scenariste"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EricToledano"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FestivalDeCannes"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Francais"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#France"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FrancoisCluzet"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Gaumont"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Italie"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JackDawson"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JamesCameron"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Scenariste"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JamesCameron"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JohnTravolta"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#KateWinslet"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Keiko"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeonardoDiCaprio"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LongMetrage"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Miramax"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#MostraDeVenise"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OlivierNakache"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Scenariste"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OlivierNakache"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OmarSy"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleurFilm1998"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleurRealisateur1998"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleureChanson1995"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PalmeDOr1994"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Philippe"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Policier"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#QuentinTarantino"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Scenariste"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#QuentinTarantino"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RobMinkoff"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RogerAllers"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Romance"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RoseDeWittBukater"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RoyaumeUni"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Simba"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SimonWincer"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#TwentiethCenturyFox"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#VincentVega"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#WaltDisneyPictures"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#WarnerBros"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Willy"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#seDerouleDans"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Berlinale"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Allemagne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#redigeePar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueIntouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueB"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#redigeePar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueTitanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueA"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#seDerouleDans"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FestivalDeCannes"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#France"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourNationalite"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FrancoisCluzet"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#France"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#interprete"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FrancoisCluzet"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Philippe"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aSiegeDans"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Gaumont"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#France"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourActeur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FrancoisCluzet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourActeur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OmarSy"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LongMetrage"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Drame"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Comedie"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPaysOrigine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#France"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Driss"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Philippe"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourReview"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueIntouchables"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEcritPar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OlivierNakache"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEcritPar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EricToledano"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEnLangue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Francais"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estProduitPar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Gaumont"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OlivierNakache"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EricToledano"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourNationalite"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JamesCameron"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRemporte"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JamesCameron"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleurRealisateur1998"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#interprete"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JohnTravolta"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#VincentVega"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourNationalite"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#KateWinslet"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RoyaumeUni"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#interprete"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#KateWinslet"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RoseDeWittBukater"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Animation"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Aventure"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPaysOrigine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Simba"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRecu"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleureChanson1995"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEnLangue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Anglais"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estProduitPar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#WaltDisneyPictures"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RobMinkoff"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RogerAllers"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourNationalite"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeonardoDiCaprio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#interprete"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeonardoDiCaprio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JackDawson"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aSiegeDans"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Miramax"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#seDerouleDans"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#MostraDeVenise"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Italie"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourNationalite"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OmarSy"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#France"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRemporte"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OmarSy"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CesarMeilleurActeur2012"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#interprete"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OmarSy"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Driss"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estDecernePar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PalmeDOr1994"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FestivalDeCannes"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourActeur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JohnTravolta"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LongMetrage"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Policier"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPaysOrigine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#VincentVega"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRecu"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PalmeDOr1994"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEcritPar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#QuentinTarantino"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEnLangue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Anglais"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estPresenteA"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FestivalDeCannes"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estProduitPar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Miramax"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#QuentinTarantino"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourNationalite"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#QuentinTarantino"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourAnimal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Keiko"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LongMetrage"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Aventure"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPaysOrigine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Willy"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEnLangue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Anglais"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estProduitPar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#WarnerBros"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SimonWincer"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourActeur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeonardoDiCaprio"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourActeur"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#KateWinslet"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LongMetrage"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Romance"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Drame"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPaysOrigine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RoseDeWittBukater"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JackDawson"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourReview"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueTitanic"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRecu"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleurFilm1998"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEcritPar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JamesCameron"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEnLangue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Anglais"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEnLangue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Francais"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estProduitPar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#TwentiethCenturyFox"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JamesCameron"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aSiegeDans"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#TwentiethCenturyFox"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aSiegeDans"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#WaltDisneyPictures"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aSiegeDans"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#WarnerBros"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeISO"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Allemagne"/>
+        <Literal datatypeIRI="&xsd;string">DE</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPays"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Allemagne"/>
+        <Literal datatypeIRI="&xsd;string">Allemagne</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeLangue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Anglais"/>
+        <Literal datatypeIRI="&xsd;string">en</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomLangue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Anglais"/>
+        <Literal datatypeIRI="&xsd;string">Anglais</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomCategorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Animation"/>
+        <Literal datatypeIRI="&xsd;string">Animation</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Aventure"/>
+        <Literal datatypeIRI="&xsd;string">Aventure</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeCreation"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Berlinale"/>
+        <Literal datatypeIRI="&xsd;gYear">1951</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomFestival"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Berlinale"/>
+        <Literal datatypeIRI="&xsd;string">Berlinale</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#ville"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Berlinale"/>
+        <Literal datatypeIRI="&xsd;string">Berlin</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneePrix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CesarMeilleurActeur2012"/>
+        <Literal datatypeIRI="&xsd;gYear">2012</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPrix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CesarMeilleurActeur2012"/>
+        <Literal datatypeIRI="&xsd;string">César du meilleur acteur</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Comedie"/>
+        <Literal datatypeIRI="&xsd;string">Comédie</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomCategorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CourtMetrage"/>
+        <Literal datatypeIRI="&xsd;string">Court métrage</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueA"/>
+        <Literal datatypeIRI="&xsd;string">Critique A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueB"/>
+        <Literal datatypeIRI="&xsd;string">Critique B</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#datePublication"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueIntouchables"/>
+        <Literal datatypeIRI="&xsd;date">2011-11-15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#note"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueIntouchables"/>
+        <Literal datatypeIRI="&xsd;decimal">8.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#datePublication"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueTitanic"/>
+        <Literal datatypeIRI="&xsd;date">1998-01-10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#note"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#CritiqueTitanic"/>
+        <Literal datatypeIRI="&xsd;decimal">8.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomCategorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Documentaire"/>
+        <Literal datatypeIRI="&xsd;string">Documentaire</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Drame"/>
+        <Literal datatypeIRI="&xsd;string">Drame</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Driss"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Driss"/>
+        <Literal datatypeIRI="&xsd;string">Driss</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EricToledano"/>
+        <Literal datatypeIRI="&xsd;string">Toledano</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EricToledano"/>
+        <Literal datatypeIRI="&xsd;string">Éric</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeISO"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+        <Literal datatypeIRI="&xsd;string">US</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPays"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#EtatsUnis"/>
+        <Literal datatypeIRI="&xsd;string">États-Unis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeCreation"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FestivalDeCannes"/>
+        <Literal datatypeIRI="&xsd;gYear">1946</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomFestival"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FestivalDeCannes"/>
+        <Literal datatypeIRI="&xsd;string">Festival de Cannes</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#ville"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FestivalDeCannes"/>
+        <Literal datatypeIRI="&xsd;string">Cannes</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeLangue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Francais"/>
+        <Literal datatypeIRI="&xsd;string">fr</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomLangue"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Francais"/>
+        <Literal datatypeIRI="&xsd;string">Français</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeISO"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#France"/>
+        <Literal datatypeIRI="&xsd;string">FR</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPays"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#France"/>
+        <Literal datatypeIRI="&xsd;string">France</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FrancoisCluzet"/>
+        <Literal datatypeIRI="&xsd;string">Cluzet</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#FrancoisCluzet"/>
+        <Literal datatypeIRI="&xsd;string">François</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeFondation"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Gaumont"/>
+        <Literal datatypeIRI="&xsd;gYear">1895</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomStudio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Gaumont"/>
+        <Literal datatypeIRI="&xsd;string">Gaumont</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeSortie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <Literal datatypeIRI="&xsd;gYear">2011</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <Literal datatypeIRI="&xsd;positiveInteger">112</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Intouchables"/>
+        <Literal datatypeIRI="&xsd;string">Intouchables</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeISO"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Italie"/>
+        <Literal datatypeIRI="&xsd;string">IT</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPays"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Italie"/>
+        <Literal datatypeIRI="&xsd;string">Italie</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JackDawson"/>
+        <Literal datatypeIRI="&xsd;boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JackDawson"/>
+        <Literal datatypeIRI="&xsd;string">Jack Dawson</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JamesCameron"/>
+        <Literal datatypeIRI="&xsd;date">1954-08-16</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JamesCameron"/>
+        <Literal datatypeIRI="&xsd;string">Cameron</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JamesCameron"/>
+        <Literal datatypeIRI="&xsd;string">James</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JohnTravolta"/>
+        <Literal datatypeIRI="&xsd;date">1954-02-18</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JohnTravolta"/>
+        <Literal datatypeIRI="&xsd;string">Travolta</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#JohnTravolta"/>
+        <Literal datatypeIRI="&xsd;string">John</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#KateWinslet"/>
+        <Literal datatypeIRI="&xsd;date">1975-10-05</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#KateWinslet"/>
+        <Literal datatypeIRI="&xsd;string">Winslet</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#KateWinslet"/>
+        <Literal datatypeIRI="&xsd;string">Kate</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#espece"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Keiko"/>
+        <Literal datatypeIRI="&xsd;string">Orque</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomAnimal"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Keiko"/>
+        <Literal datatypeIRI="&xsd;string">Keiko</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeSortie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <Literal datatypeIRI="&xsd;gYear">1994</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <Literal datatypeIRI="&xsd;positiveInteger">88</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeRoiLion"/>
+        <Literal datatypeIRI="&xsd;string">Le Roi Lion</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeonardoDiCaprio"/>
+        <Literal datatypeIRI="&xsd;date">1974-11-11</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeonardoDiCaprio"/>
+        <Literal datatypeIRI="&xsd;string">DiCaprio</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LeonardoDiCaprio"/>
+        <Literal datatypeIRI="&xsd;string">Leonardo</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomCategorie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#LongMetrage"/>
+        <Literal datatypeIRI="&xsd;string">Long métrage</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeFondation"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Miramax"/>
+        <Literal datatypeIRI="&xsd;gYear">1979</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomStudio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Miramax"/>
+        <Literal datatypeIRI="&xsd;string">Miramax</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeCreation"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#MostraDeVenise"/>
+        <Literal datatypeIRI="&xsd;gYear">1932</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomFestival"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#MostraDeVenise"/>
+        <Literal datatypeIRI="&xsd;string">Mostra De Venise</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#ville"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#MostraDeVenise"/>
+        <Literal datatypeIRI="&xsd;string">Venise</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OlivierNakache"/>
+        <Literal datatypeIRI="&xsd;string">Nakache</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OlivierNakache"/>
+        <Literal datatypeIRI="&xsd;string">Olivier</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OmarSy"/>
+        <Literal datatypeIRI="&xsd;date">1978-01-20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OmarSy"/>
+        <Literal datatypeIRI="&xsd;string">Sy</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OmarSy"/>
+        <Literal datatypeIRI="&xsd;string">Omar</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneePrix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleurFilm1998"/>
+        <Literal datatypeIRI="&xsd;gYear">1998</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPrix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleurFilm1998"/>
+        <Literal datatypeIRI="&xsd;string">Oscar du meilleur film</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneePrix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleurRealisateur1998"/>
+        <Literal datatypeIRI="&xsd;gYear">1998</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPrix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleurRealisateur1998"/>
+        <Literal datatypeIRI="&xsd;string">Oscar du meilleur réalisateur</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneePrix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleureChanson1995"/>
+        <Literal datatypeIRI="&xsd;gYear">1995</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPrix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#OscarMeilleureChanson1995"/>
+        <Literal datatypeIRI="&xsd;string">Oscar de la meilleure chanson originale</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneePrix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PalmeDOr1994"/>
+        <Literal datatypeIRI="&xsd;gYear">1994</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPrix"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PalmeDOr1994"/>
+        <Literal datatypeIRI="&xsd;string">Palme d’or</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Philippe"/>
+        <Literal datatypeIRI="&xsd;boolean">false</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Philippe"/>
+        <Literal datatypeIRI="&xsd;string">Philippe</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Policier"/>
+        <Literal datatypeIRI="&xsd;string">Policier</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeSortie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <Literal datatypeIRI="&xsd;gYear">1994</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <Literal datatypeIRI="&xsd;positiveInteger">154</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#PulpFiction"/>
+        <Literal datatypeIRI="&xsd;string">Pulp Fiction
+</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#QuentinTarantino"/>
+        <Literal datatypeIRI="&xsd;date">1963-03-27</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#QuentinTarantino"/>
+        <Literal datatypeIRI="&xsd;string">Tarantino</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#QuentinTarantino"/>
+        <Literal datatypeIRI="&xsd;string">Quentin</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RobMinkoff"/>
+        <Literal datatypeIRI="&xsd;string">Minkoff</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RobMinkoff"/>
+        <Literal datatypeIRI="&xsd;string">Rob</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RogerAllers"/>
+        <Literal datatypeIRI="&xsd;string">Allers</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RogerAllers"/>
+        <Literal datatypeIRI="&xsd;string">Roger</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomGenre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Romance"/>
+        <Literal datatypeIRI="&xsd;string">Romance</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RoseDeWittBukater"/>
+        <Literal datatypeIRI="&xsd;boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RoseDeWittBukater"/>
+        <Literal datatypeIRI="&xsd;string">Rose DeWitt
+Bukater</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeISO"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RoyaumeUni"/>
+        <Literal datatypeIRI="&xsd;string">GB</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPays"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#RoyaumeUni"/>
+        <Literal datatypeIRI="&xsd;string">Royaume-Uni</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeSortie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <Literal datatypeIRI="&xsd;gYear">1993</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <Literal datatypeIRI="&xsd;positiveInteger">112</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SauvezWilly"/>
+        <Literal datatypeIRI="&xsd;string">Sauvez Willy</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Simba"/>
+        <Literal datatypeIRI="&xsd;boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Simba"/>
+        <Literal datatypeIRI="&xsd;string">Simba</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SimonWincer"/>
+        <Literal datatypeIRI="&xsd;string">Wincer</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#SimonWincer"/>
+        <Literal datatypeIRI="&xsd;string">Simon</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeSortie"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <Literal datatypeIRI="&xsd;gYear">1997</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <Literal datatypeIRI="&xsd;positiveInteger">194</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Titanic"/>
+        <Literal datatypeIRI="&xsd;string">Titanic</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomStudio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#TwentiethCenturyFox"/>
+        <Literal datatypeIRI="&xsd;string">20th Century Fox</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#VincentVega"/>
+        <Literal datatypeIRI="&xsd;boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#VincentVega"/>
+        <Literal datatypeIRI="&xsd;string">Vincent Vega</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomStudio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#WaltDisneyPictures"/>
+        <Literal datatypeIRI="&xsd;string">Walt Disney Pictures</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeFondation"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#WarnerBros"/>
+        <Literal datatypeIRI="&xsd;gYear">1923</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomStudio"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#WarnerBros"/>
+        <Literal datatypeIRI="&xsd;string">Warner Bros</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Willy"/>
+        <Literal datatypeIRI="&xsd;boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/cinemaonto#Willy"/>
+        <Literal datatypeIRI="&xsd;string">Willy</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourAnimal"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aEcrit"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEcritPar"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourActeur"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#joueDans"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourAnimal"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#figureDans"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estCategorieDe"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estGenreDe"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourNationalite"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estNationaliteDe"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estPaysOrigineDe"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPaysOrigine"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#apparaitDans"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourReview"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#concerne"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRecu"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estAttribueAFilm"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#redigeePar"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRedige"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRemporte"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estAttribueAPersonne"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aSiegeDans"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estSiegeDe"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#seDerouleDans"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#accueille"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estDecernePar"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#decerne"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEnLangue"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estLangueDe"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#interprete"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estInterpretePar"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#presente"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estPresenteA"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estProduitPar"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#produit"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#realise"/>
+    </InverseObjectProperties>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aSiegeDans"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#concerne"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estDecernePar"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#redigeePar"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#seDerouleDans"/>
+    </FunctionalObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aEcrit"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Scenariste"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourActeur"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourAnimal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourNationalite"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPaysOrigine"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourReview"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRecu"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRedige"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRemporte"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aSiegeDans"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#accueille"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#apparaitDans"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#concerne"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#decerne"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estAttribueAFilm"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estAttribueAPersonne"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estCategorieDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estDecernePar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEcritPar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEnLangue"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estGenreDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estInterpretePar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estLangueDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estNationaliteDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estPaysOrigineDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estPresenteA"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estProduitPar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estSiegeDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#figureDans"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#interprete"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#joueDans"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#presente"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#produit"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#realise"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#redigeePar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#seDerouleDans"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aEcrit"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourActeur"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourAnimal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourCategorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourGenre"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourNationalite"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPaysOrigine"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourPersonnage"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aPourReview"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRecu"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRedige"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aRemporte"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#aSiegeDans"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#accueille"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#apparaitDans"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#concerne"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#decerne"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estAttribueAFilm"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estAttribueAPersonne"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estCategorieDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estDecernePar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEcritPar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Scenariste"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estEnLangue"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estGenreDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estInterpretePar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Acteur"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estLangueDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estNationaliteDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estPaysOrigineDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estPresenteA"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estProduitPar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estRealisePar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Realisateur"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#estSiegeDe"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#figureDans"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#interprete"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#joueDans"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#presente"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#produit"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#realise"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#redigeePar"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://www.semanticweb.org/cinemaonto#seDerouleDans"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeCreation"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneePrix"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeISO"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeLangue"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#datePublication"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#espece"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomAnimal"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomCategorie"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomFestival"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomLangue"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPays"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPrix"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomStudio"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#note"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#synopsis"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#ville"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeCreation"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeFondation"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneePrix"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeSortie"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeISO"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeLangue"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#datePublication"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#espece"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomAnimal"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomCategorie"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomFestival"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomGenre"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomLangue"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPays"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPrix"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomStudio"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#note"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#synopsis"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#ville"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeCreation"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeFondation"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneePrix"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeSortie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeISO"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeLangue"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#datePublication"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#espece"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+        <ObjectUnionOf>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+            <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomAnimal"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Animal"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomCategorie"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Categorie"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomFestival"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomGenre"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Genre"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomLangue"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Langue"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPays"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Pays"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personnage"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPrix"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Prix"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomStudio"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Studio"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#note"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Review"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Personne"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#synopsis"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Film"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#ville"/>
+        <Class IRI="http://www.semanticweb.org/cinemaonto#Festival"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeCreation"/>
+        <Datatype abbreviatedIRI="xsd:gYear"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeFondation"/>
+        <Datatype abbreviatedIRI="xsd:gYear"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneePrix"/>
+        <Datatype abbreviatedIRI="xsd:gYear"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#anneeSortie"/>
+        <Datatype abbreviatedIRI="xsd:gYear"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeISO"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#codeLangue"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#dateNaissance"/>
+        <Datatype abbreviatedIRI="xsd:date"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#datePublication"/>
+        <Datatype abbreviatedIRI="xsd:date"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#duree"/>
+        <Datatype abbreviatedIRI="xsd:positiveInteger"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#espece"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#estFictif"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#idWikidata"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nom"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomAnimal"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomCategorie"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomFestival"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomGenre"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomLangue"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPays"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPersonnage"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomPrix"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#nomStudio"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#note"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#prenom"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#synopsis"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#titre"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://www.semanticweb.org/cinemaonto#ville"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 3.4.2) http://owlapi.sourceforge.net -->
+
